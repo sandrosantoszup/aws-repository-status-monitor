@@ -1,4 +1,4 @@
-awscli==1.18.122
+awscli==1.44.38
 aws-cdk.aws-apigateway==1.46.0
 aws-cdk.aws-cloudwatch==1.46.0
 aws-cdk.aws-events==1.46.0
